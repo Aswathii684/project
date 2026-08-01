@@ -26,7 +26,7 @@ A full-stack Job Portal built using the MERN stack.
 ### Clone the repository
 
 ```bash
-git clone https://github.com/Aswathii684/your-repository.git
+git clone https://github.com/Aswathii684/project.git
 ```
 
 ### Backend
